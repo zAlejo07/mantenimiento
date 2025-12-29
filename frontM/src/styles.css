@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+  
+.swal2-container {
+  z-index: 9999 !important;
+}
+  
+.form-background {
+  background-image: url('/src/assets/ImagenFondo.jpg'); /* Reemplaza esto con la ruta real de tu imagen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 20px; /* Ajusta el padding según sea necesario */
+}
+
+/* Ejemplo de estilos en Tailwind CSS */
+.mx-1 {
+  margin-left: 0.25rem;
+  margin-right: 0.25rem;
+}
+
+.modal {
+  z-index: 9999;
+}
